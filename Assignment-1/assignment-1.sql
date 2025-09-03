@@ -48,7 +48,7 @@ CREATE TABLE contacts (
 
 -- inserts (10)
 INSERT INTO contacts (user_id, name, phone, email, relationship) VALUES
-(1,'Massey','555-1001','massey@work.com','manager'),
+(1,'Dad','555-1001','dad@example.com','manager'),
 (1,'Mom','555-2002','mom@example.com','family'),
 (1,'Gym Buddy','555-3003',NULL,'friend'),
 (1,'Landlord','555-4004','landlord@rent.com','landlord'),
@@ -98,7 +98,7 @@ CREATE TABLE tasks (
 -- inserts (10)
 INSERT INTO tasks (list_id, title, details, priority, status, due_date, created_at) VALUES
 (1,'Finish SQL homework','CREATE/INSERT/DELETE/UPDATE practice',1,'doing','2025-09-05','2025-09-01 10:00:00'),
-(1,'Study Linear Algebra','review eigenstuff',2,'todo','2025-09-08','2025-09-01 10:05:00'),
+(1,'Study Statistics','machine learning concepts',2,'todo','2025-09-08','2025-09-01 10:05:00'),
 (2,'Fix partial valve bug','check DCS issue #412',1,'todo','2025-09-04','2025-09-01 11:00:00'),
 (2,'Prepare sprint demo','NSW highlight node',2,'doing','2025-09-06','2025-09-01 11:10:00'),
 (3,'Push workout A','bench + accessories',2,'todo','2025-09-03','2025-09-01 12:00:00'),
